@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LocalRise AI — ยกระดับชุมชน ด้วย AI</title>
+  <meta name="description" content="แพลตฟอร์ม AI ครบวงจร เพื่อเพิ่มมูลค่าสินค้า สร้างแบรนด์ ทำการตลาด และเชื่อมต่อช่องทางขายให้ชุมชน" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Scroll Progress -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#" class="navbar-logo">
+        <div class="logo-icon">🌱</div>
+        LocalRise AI
+      </a>
+      <div class="navbar-links" id="navLinks">
+        <a href="#problem">ปัญหา</a>
+        <a href="#solution">แนวทาง</a>
+        <a href="#features">ฟีเจอร์</a>
+        <a href="#target">กลุ่มเป้าหมาย</a>
+        <a href="#outcomes">ผลลัพธ์</a>
+        <a href="#differentiators">จุดเด่น</a>
+        <a href="#cta" class="navbar-cta">เริ่มต้นใช้งาน</a>
+      </div>
+      <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-particles" id="heroParticles"></div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span>✨</span> นวัตกรรมเพื่อชุมชน
+        </div>
+        <h1>
+          ยกระดับเศรษฐกิจชุมชน<br/>
+          ด้วย <span class="highlight" id="typewriter">AI อัจฉริยะ</span><span class="typewriter-cursor">|</span>
+        </h1>
+        <p class="hero-description">
+          แพลตฟอร์ม AI ครบวงจร เพื่อเพิ่มมูลค่าสินค้า สร้างแบรนด์ ทำการตลาด
+          และเชื่อมต่อช่องทางขายให้ชุมชนไทยอย่างยั่งยืน
+        </p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" onclick="document.getElementById('features').scrollIntoView({behavior:'smooth'})">
+            🚀 สำรวจฟีเจอร์
+          </button>
+          <button class="btn btn-outline" onclick="document.getElementById('problem').scrollIntoView({behavior:'smooth'})">
+            📖 เรียนรู้เพิ่มเติม
+          </button>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <div class="hero-stat-number" data-count="8">0</div>
+            <div class="hero-stat-label">ฟีเจอร์ AI อัจฉริยะ</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-number" data-count="5">0</div>
+            <div class="hero-stat-label">กลุ่มเป้าหมายหลัก</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-number" data-count="100">0</div>
+            <div class="hero-stat-label">% ครบวงจร</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="phone-mockup">
+          <div class="phone-screen">
+            <div class="phone-notch"></div>
+            <div class="phone-app-header">
+              <div class="app-logo">🌱</div>
+              <div>
+                <h4>LocalRise AI</h4>
+                <p>ยกระดับชุมชน ด้วย AI</p>
+              </div>
+            </div>
+            <div class="phone-app-content">
+              <div class="phone-menu-grid">
+                <div class="phone-menu-item">
+                  <div class="menu-icon green">📊</div>
+                  <span>วิเคราะห์ชุมชน</span>
+                </div>
+                <div class="phone-menu-item">
+                  <div class="menu-icon blue">🎨</div>
+                  <span>สร้างแบรนด์</span>
+                </div>
+                <div class="phone-menu-item">
+                  <div class="menu-icon orange">📢</div>
+                  <span>การตลาด</span>
+                </div>
+                <div class="phone-menu-item">
+                  <div class="menu-icon purple">🏪</div>
+                  <span>ร้านฝากขาย</span>
+                </div>
+              </div>
+              <div class="phone-stat-bar">
+                <div class="bar-header">
+                  <span>รายได้ชุมชน</span>
+                  <span class="bar-value">+35%</span>
+                </div>
+                <div class="progress-bar">
+                  <div class="fill" style="width: 0%" data-width="75%"></div>
+                </div>
+              </div>
+              <div class="phone-stat-bar">
+                <div class="bar-header">
+                  <span>มูลค่าสินค้าเพิ่ม</span>
+                  <span class="bar-value">+25%</span>
+                </div>
+                <div class="progress-bar">
+                  <div class="fill" style="width: 0%" data-width="60%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Floating Badges -->
+          <div class="floating-badge badge-1">
+            <div class="badge-icon success">✅</div>
+            <div>
+              <div style="font-size:0.75rem;font-weight:700;">จับคู่ร้านสำเร็จ</div>
+              <div style="font-size:0.65rem;color:#888;">เมื่อ 2 นาทีที่แล้ว</div>
+            </div>
+          </div>
+          <div class="floating-badge badge-2">
+            <div class="badge-icon warning">📦</div>
+            <div>
+              <div style="font-size:0.75rem;font-weight:700;">สินค้าใหม่ +12</div>
+              <div style="font-size:0.65rem;color:#888;">เพิ่มขึ้นวันนี้</div>
+            </div>
+          </div>
+          <div class="floating-badge badge-3">
+            <div class="badge-icon info">📈</div>
+            <div>
+              <div style="font-size:0.75rem;font-weight:700;">ยอดขาย ↑ 42%</div>
+              <div style="font-size:0.65rem;color:#888;">เทียบเดือนก่อน</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROBLEM SECTION ===== -->
+  <section class="problem-section" id="problem">
+    <div class="container">
+      <div class="text-center" style="margin-bottom: var(--space-xl);">
+        <div class="section-tag red">⚠️ สาเหตุหลักที่นำมาแก้ไข</div>
+        <h2 class="section-title">ปัญหาเศรษฐกิจซบเซาในชุมชน</h2>
+        <p class="section-subtitle mx-auto">
+          ชุมชนไทยจำนวนมากยังพึ่งพาอาชีพเดิม ขาดโอกาสในการเพิ่มมูลค่าสินค้า
+          ทำให้เกิดผลกระทบเป็นลูกโซ่ต่อเศรษฐกิจท้องถิ่น
+        </p>
+      </div>
+
+      <div class="problem-grid">
+        <!-- Root Cause -->
+        <div class="animate-on-scroll">
+          <div class="problem-card">
+            <h3>🔍 ขาดการสร้างมูลค่าเพิ่ม</h3>
+            <p>
+              หลายชุมชนยังพึ่งพาอาชีพเดิมหรือขายวัตถุดิบ แบบเดิมๆ เช่น ขายผลผลิตเกษตรโดยไม่แปรรูป
+              ทำให้รายได้ขึ้นอยู่กับราคาตลาดและแข่งขันยาก
+              เมื่อราคาตกหรือคนซื้อน้อย รายได้ทั้งชุมชนจะลดลงทันที
+              จึงทำให้เศรษฐกิจชุมชนซบเซาเข้าได้ง่าย
+            </p>
+          </div>
+
+          <!-- Research Reference -->
+          <div class="research-ref">
+            <h4>📚 อ้างอิงงานวิจัย</h4>
+            <p>
+              ปัญญา ใจคำ และคณะ (2560). ปัจจัยที่มีผลต่อการพัฒนาเศรษฐกิจชุมชน.
+              วารสารเศรษฐศาสตร์ทางสังคมศาสตร์, 7(3), 1–12.
+            </p>
+            <p style="margin-top: 0.5rem;">
+              งานวิจัยพบว่าปัจจัย "การสร้างมูลค่าเพิ่มของสินค้าและการพัฒนาอาชีพใหม่"
+              มีอิทธิพลเชิงบวกต่อการพัฒนาเศรษฐกิจชุมชนอย่างมีนัยสำคัญทางสถิติ
+            </p>
+            <div class="stat-highlight">
+              📊 β = 0.620, p &lt; 0.01
+            </div>
+          </div>
+
+          <!-- Supporting Research -->
+          <div class="research-ref" style="margin-top: var(--space-sm); border-left-color: var(--clr-primary);">
+            <h4 style="color: var(--clr-primary);">🏆 งานวิจัยสนับสนุน</h4>
+            <p>
+              พิสิทธิ์ ธนูและคณะ (2561). การเพิ่มมูลค่าสินค้า OTOP โดยระบบรวบรวมเศรษฐกิจชุมชน.
+              ผลการวิจัยพบว่า ชุมชนที่มีการแปรรูปสินค้า สร้างแบรนด์
+              และจำหน่ายผ่านช่องทางออนไลน์ มีรายได้เพิ่มขึ้นเฉลี่ย 25-35%
+            </p>
+          </div>
+        </div>
+
+        <!-- Impacts Cascade -->
+        <div class="animate-on-scroll" style="animation-delay: 0.2s;">
+          <h3 style="color: var(--clr-danger); margin-bottom: var(--space-sm); display: flex; align-items: center; gap: 0.5rem;">
+            💥 ผลกระทบที่เกิดขึ้น (Chain Reaction)
+          </h3>
+          <div class="impacts-cascade">
+            <div class="impact-item">
+              <span class="impact-icon">💰</span>
+              <span class="impact-text">รายได้ของครัวเรือนต่ำ เงินหมุนเวียนน้อย</span>
+              <span class="impact-arrow">↓</span>
+            </div>
+            <div class="impact-item">
+              <span class="impact-icon">🏪</span>
+              <span class="impact-text">ธุรกิจในชุมชนขายได้น้อย การค้าขายไม่คล่อง</span>
+              <span class="impact-arrow">↓</span>
+            </div>
+            <div class="impact-item">
+              <span class="impact-icon">👷</span>
+              <span class="impact-text">การจ้างงานลดลง เกิดการว่างงาน/ย้ายถิ่น</span>
+              <span class="impact-arrow">↓</span>
+            </div>
+            <div class="impact-item">
+              <span class="impact-icon">🛒</span>
+              <span class="impact-text">กำลังซื้อลดลง กระทบการบริโภคในชุมชน</span>
+              <span class="impact-arrow">↓</span>
+            </div>
+            <div class="impact-item">
+              <span class="impact-icon">📉</span>
+              <span class="impact-text">คุณภาพชีวิตลดลง เกิดความเหลื่อมล้ำมากขึ้น</span>
+            </div>
+          </div>
+
+          <div style="margin-top: var(--space-md); padding: 1rem; background: linear-gradient(135deg, #fef2f2, #fff); border-radius: var(--radius-sm); border: 1px dashed var(--clr-danger-light); text-align: center;">
+            <p style="font-size: 0.9rem; color: var(--clr-danger); font-weight: 600;">
+              🔄 วงจรปัญหาเศรษฐกิจซบเซา — ต้องแก้ไขที่ต้นเหตุ
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SOLUTION SECTION ===== -->
+  <section class="solution-section" id="solution">
+    <div class="container">
+      <div class="solution-intro">
+        <div class="solution-text animate-on-scroll">
+          <div class="section-tag green">💡 แนวทางแก้ไข</div>
+          <h2 class="section-title">
+            นวัตกรรมที่ใช้แก้ปัญหา:<br/>
+            <span class="accent">LocalRise AI</span>
+          </h2>
+          <p>
+            แอปพลิเคชัน แพลตฟอร์ม AI ครบวงจร เพื่อเพิ่มมูลค่าสินค้า สร้างแบรนด์
+            ทำการตลาด และเชื่อมต่อช่องทางขายให้ชุมชน
+            โดยมุ่งเน้นการเพิ่มมูลค่าสินค้า (แปรรูป สร้างแบรนด์ ขายออนไลน์ หรือสร้างอาชีพเสริม)
+          </p>
+          <p style="margin-top: var(--space-sm);">
+            ชุมชนจะสามารถสร้างรายได้ที่มั่นคง เพิ่มขีดความสามารถในการแข่งขัน
+            และฟื้นเศรษฐกิจได้อย่างยั่งยืน
+          </p>
+        </div>
+
+        <div class="solution-visual animate-on-scroll" style="animation-delay: 0.2s;">
+          <div class="ai-flow-diagram">
+            <div class="ai-flow-progress-line" id="flowProgressLine"></div>
+            <div class="flow-step">
+              <div class="step-num">1</div>
+              <div class="step-text">
+                <h4>วิเคราะห์ศักยภาพ</h4>
+                <p>AI วิเคราะห์ทรัพยากร อัตลักษณ์ชุมชน</p>
+              </div>
+            </div>
+            <div class="flow-connector"></div>
+            <div class="flow-step">
+              <div class="step-num">2</div>
+              <div class="step-text">
+                <h4>สร้างสินค้า & แบรนด์</h4>
+                <p>ออกแบบสินค้าตามเทรนด์ สร้างโลโก้</p>
+              </div>
+            </div>
+            <div class="flow-connector"></div>
+            <div class="flow-step">
+              <div class="step-num">3</div>
+              <div class="step-text">
+                <h4>ทำการตลาดอัจฉริยะ</h4>
+                <p>สร้างคอนเทนต์ แคมเปญ ตัดต่อวิดีโอ</p>
+              </div>
+            </div>
+            <div class="flow-connector"></div>
+            <div class="flow-step">
+              <div class="step-num">4</div>
+              <div class="step-text">
+                <h4>เชื่อมต่อช่องทางขาย</h4>
+                <p>จับคู่ร้านฝากขาย จัดการคำสั่งซื้อ</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FEATURES SECTION ===== -->
+  <section class="features-section" id="features">
+    <div class="container">
+      <div class="text-center" style="margin-bottom: var(--space-xl); position: relative; z-index: 1;">
+        <div class="section-tag white">🤖 ฟีเจอร์ทั้งหมด</div>
+        <h2 class="section-title">8 ฟีเจอร์ AI อัจฉริยะ</h2>
+        <p class="section-subtitle mx-auto">
+          ครบทุกขั้นตอนตั้งแต่วิเคราะห์ศักยภาพ สร้างสินค้า สร้างแบรนด์ ทำการตลาด ไปจนถึงกระจายรายได้สู่ชุมชน
+        </p>
+      </div>
+
+      <div class="features-grid">
+        <!-- Feature 1 -->
+        <div class="feature-card animate-on-scroll">
+          <div class="feature-number">1</div>
+          <span class="feature-icon">📊</span>
+          <h4>AI วิเคราะห์ศักยภาพชุมชน</h4>
+          <p>วิเคราะห์วัตถุดิบ ทรัพยากร และอัตลักษณ์ชุมชน เพื่อหาโอกาสสร้างสินค้าและอาชีพใหม่</p>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="feature-card animate-on-scroll" style="animation-delay: 0.1s;">
+          <div class="feature-number">2</div>
+          <span class="feature-icon">🎯</span>
+          <h4>สร้างสินค้าให้ตรงเทรนด์</h4>
+          <p>AI วิเคราะห์เทรนด์ตลาดและแนะนำไอเดียสินค้า สูตร ต้นทุน วัตถุ และโอกาสในการขาย</p>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="feature-card animate-on-scroll" style="animation-delay: 0.2s;">
+          <div class="feature-number">3</div>
+          <span class="feature-icon">🎨</span>
+          <h4>สร้างแบรนด์อัตโนมัติ</h4>
+          <p>AI ออกแบบชื่อแบรนด์ โลโก้ สี แพ็คเกจดีไซน์ บรรจุภัณฑ์ และเรื่องราวผลิตภัณฑ์ชุมชน</p>
+        </div>
+
+        <!-- Feature 4 -->
+        <div class="feature-card animate-on-scroll" style="animation-delay: 0.3s;">
+          <div class="feature-number">4</div>
+          <span class="feature-icon">📢</span>
+          <h4>ทำการตลาดอัจฉริยะ</h4>
+          <p>สร้างคอนเทนต์ แคมเปญ ตัดต่อ คลิปสินค้า เสนอช่องทาง และวิเคราะห์กลุ่มเป้าหมายอัตโนมัติ</p>
+        </div>
+
+        <!-- Feature 5 -->
+        <div class="feature-card animate-on-scroll" style="animation-delay: 0.4s;">
+          <div class="feature-number">5</div>
+          <span class="feature-icon">🤝</span>
+          <h4>จับคู่ร้านฝากขายด้วย AI</h4>
+          <p>ระบบจับคู่ร้านฝากขายอัจฉริยะ พร้อมรับฝากขาย สต็อกสินค้า พื้นที่ว่าง เงื่อนไข และคาดการณ์ยอดขาย</p>
+        </div>
+
+        <!-- Feature 6 -->
+        <div class="feature-card animate-on-scroll" style="animation-delay: 0.5s;">
+          <div class="feature-number">6</div>
+          <span class="feature-icon">📦</span>
+          <h4>ระบบจัดการคำสั่งซื้อ & สต็อก</h4>
+          <p>ติดตามยอดขาย สต็อกสินค้า แจ้งเตือนเติมสินค้า และวิเคราะห์แนวโน้มการขาย</p>
+        </div>
+
+        <!-- Feature 7 -->
+        <div class="feature-card animate-on-scroll" style="animation-delay: 0.6s;">
+          <div class="feature-number">7</div>
+          <span class="feature-icon">💰</span>
+          <h4>กระจายรายได้สู่ชุมชน</h4>
+          <p>กำหนดสัดส่วนและแบ่งรายได้อย่างเป็นระบบ ให้ทุกภาคส่วนในชุมชนอย่างโปร่งใส</p>
+        </div>
+
+        <!-- Feature 8 -->
+        <div class="feature-card animate-on-scroll" style="animation-delay: 0.7s;">
+          <div class="feature-number">8</div>
+          <span class="feature-icon">📚</span>
+          <h4>เรียนรู้และพัฒนาต่อเนื่อง</h4>
+          <p>คลังความรู้ คอร์สออนไลน์ เทคนิคการตลาด ให้ทุกภาคส่วนชุมชนอย่างโปร่งใส พร้อม AI ให้คำแนะนำ</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TARGET AUDIENCE ===== -->
+  <section class="target-section" id="target">
+    <div class="container">
+      <div class="text-center" style="margin-bottom: var(--space-xl);">
+        <div class="section-tag blue">🎯 กลุ่มเป้าหมาย</div>
+        <h2 class="section-title">ใครใช้ LocalRise AI ได้บ้าง?</h2>
+        <p class="section-subtitle mx-auto">
+          ออกแบบมาเพื่อทุกคนในชุมชนที่ต้องการสร้างรายได้เพิ่มและพัฒนาเศรษฐกิจท้องถิ่น
+        </p>
+      </div>
+
+      <div class="target-grid">
+        <div class="target-card animate-on-scroll">
+          <div class="target-avatar green">🏘️</div>
+          <h4>วิสาหกิจชุมชน</h4>
+          <p>ผู้ผลิตท้องถิ่นที่ต้องการยกระดับสินค้า</p>
+        </div>
+        <div class="target-card animate-on-scroll" style="animation-delay: 0.1s;">
+          <div class="target-avatar blue">🌾</div>
+          <h4>เกษตรกร / กลุ่มแม่บ้าน</h4>
+          <p>ผู้ผลิตวัตถุดิบที่ต้องการแปรรูปสินค้า</p>
+        </div>
+        <div class="target-card animate-on-scroll" style="animation-delay: 0.2s;">
+          <div class="target-avatar orange">🏪</div>
+          <h4>ผู้ประกอบการรายย่อย</h4>
+          <p>ร้านค้าขนาดเล็กที่ต้องการขยายตลาด</p>
+        </div>
+        <div class="target-card animate-on-scroll" style="animation-delay: 0.3s;">
+          <div class="target-avatar purple">👩‍💼</div>
+          <h4>คนหนุ่มสาววัยทำงาน</h4>
+          <p>ผู้สนใจอาชีพเสริมและรายได้พิเศษ</p>
+        </div>
+        <div class="target-card animate-on-scroll" style="animation-delay: 0.4s;">
+          <div class="target-avatar pink">🎁</div>
+          <h4>ร้านค้าของฝาก</h4>
+          <p>ร้านค้าเพื่อสุขภาพที่สนใจรับฝากขาย</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== OUTCOMES SECTION ===== -->
+  <section class="outcomes-section" id="outcomes">
+    <div class="container">
+      <div class="text-center" style="margin-bottom: var(--space-xl); position: relative; z-index: 1;">
+        <div class="section-tag white">🏆 ผลลัพธ์ที่คาดหวัง</div>
+        <h2 class="section-title">ผลลัพธ์ที่ชุมชนจะได้รับ</h2>
+        <p class="section-subtitle mx-auto">
+          เป้าหมายสูงสุดคือการสร้างเศรษฐกิจชุมชนที่เข้มแข็งและยั่งยืน
+        </p>
+      </div>
+
+      <div class="outcomes-grid">
+        <div class="outcome-card animate-on-scroll">
+          <span class="outcome-icon">📈</span>
+          <h4>เพิ่มมูลค่าสินค้า & รายได้</h4>
+          <p>สินค้าชุมชนมีมูลค่าเพิ่มขึ้น รายได้ครัวเรือนเพิ่มอย่างยั่งยืน</p>
+        </div>
+        <div class="outcome-card animate-on-scroll" style="animation-delay: 0.1s;">
+          <span class="outcome-icon">💼</span>
+          <h4>สร้างอาชีพเสริม & รายได้เสริม</h4>
+          <p>เปิดโอกาสอาชีพใหม่ให้คนในชุมชนมีทางเลือกมากขึ้น</p>
+        </div>
+        <div class="outcome-card animate-on-scroll" style="animation-delay: 0.2s;">
+          <span class="outcome-icon">🔄</span>
+          <h4>เงินหมุนเวียนเพิ่มขึ้น</h4>
+          <p>เศรษฐกิจในชุมชนเงินหมุนเวียนมากขึ้น การค้าขายคล่องตัว</p>
+        </div>
+        <div class="outcome-card animate-on-scroll" style="animation-delay: 0.3s;">
+          <span class="outcome-icon">💪</span>
+          <h4>เศรษฐกิจชุมชนเข้มแข็ง</h4>
+          <p>ชุมชนพึ่งพาตนเองได้ มีความสามารถในการแข่งขัน</p>
+        </div>
+        <div class="outcome-card animate-on-scroll" style="animation-delay: 0.4s;">
+          <span class="outcome-icon">🌟</span>
+          <h4>คุณภาพชีวิตดีขึ้น</h4>
+          <p>ลดความเหลื่อมล้ำ สร้างโอกาสที่เท่าเทียมในชุมชน</p>
+        </div>
+        <div class="outcome-card animate-on-scroll" style="animation-delay: 0.5s;">
+          <span class="outcome-icon">🌱</span>
+          <h4>การพัฒนาที่ยั่งยืน</h4>
+          <p>ชุมชนเรียนรู้และพัฒนาอย่างต่อเนื่องด้วย AI</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== DIFFERENTIATORS SECTION ===== -->
+  <section class="diff-section" id="differentiators">
+    <div class="container">
+      <div class="text-center" style="margin-bottom: var(--space-xl);">
+        <div class="section-tag gold">⭐ จุดเด่นที่แตกต่างจากแอปอื่น</div>
+        <h2 class="section-title">ทำไมต้อง LocalRise AI?</h2>
+        <p class="section-subtitle mx-auto">
+          ไม่ใช่แค่แอปขายของออนไลน์ แต่เป็นระบบ AI ครบวงจรที่เข้าใจชุมชนจริงๆ
+        </p>
+      </div>
+
+      <div class="diff-grid">
+        <div class="diff-card animate-on-scroll">
+          <div class="diff-icon">🧠</div>
+          <div class="diff-text">
+            <h4>AI วิเคราะห์ศักยภาพชุมชนอย่างลึกซึ้ง</h4>
+            <p>ไม่ใช่แค่ขายของออนไลน์ แต่เข้าใจรากฐานทรัพยากรในชุมชน และแนะนำตลาดจริง</p>
+          </div>
+        </div>
+        <div class="diff-card animate-on-scroll" style="animation-delay: 0.1s;">
+          <div class="diff-icon">🤝</div>
+          <div class="diff-text">
+            <h4>ระบบรับฝากขายอัจฉริยะ (Smart Consignment)</h4>
+            <p>จับคู่ร้านฝากขายที่เหมาะสมด้วย AI ช่วยลดความเสี่ยงและเพิ่มโอกาสขาย</p>
+          </div>
+        </div>
+        <div class="diff-card animate-on-scroll" style="animation-delay: 0.2s;">
+          <div class="diff-icon">💎</div>
+          <div class="diff-text">
+            <h4>กระจายรายได้สู่ชุมชนโปร่งใส</h4>
+            <p>รายงานรายได้ทุกทุกหยด อย่างเป็นระบบ ให้ทุกภาคส่วนในชุมชนตรวจสอบได้</p>
+          </div>
+        </div>
+        <div class="diff-card animate-on-scroll" style="animation-delay: 0.3s;">
+          <div class="diff-icon">✅</div>
+          <div class="diff-text">
+            <h4>ตรวจสอบมาตรฐานสินค้าง่าย</h4>
+            <p>ตรวจสอบข้อมูลมาตรฐานที่จำเป็น เพื่อให้สินค้าชุมชนมีคุณภาพและน่าเชื่อถือ</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA SECTION ===== -->
+  <section class="cta-section" id="cta">
+    <div class="container">
+      <div class="cta-card animate-on-scroll">
+        <h2>พร้อมยกระดับเศรษฐกิจชุมชนแล้วหรือยัง?</h2>
+        <p>
+          เริ่มต้นใช้ LocalRise AI วันนี้ เพื่อสร้างมูลค่าเพิ่มให้สินค้า
+          สร้างแบรนด์ และเชื่อมต่อช่องทางขายอย่างครบวงจร
+        </p>
+        <div class="cta-actions">
+          <button class="btn btn-white">
+            🚀 เริ่มต้นใช้งานฟรี
+          </button>
+          <button class="btn btn-outline">
+            📞 ติดต่อทีมงาน
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="navbar-logo">
+            <div class="logo-icon">🌱</div>
+            LocalRise AI
+          </a>
+          <p>แพลตฟอร์ม AI ครบวงจร ยกระดับเศรษฐกิจชุมชนไทยอย่างยั่งยืน</p>
+        </div>
+        <div class="footer-col">
+          <h4>ฟีเจอร์</h4>
+          <a href="#features">วิเคราะห์ชุมชน</a>
+          <a href="#features">สร้างแบรนด์</a>
+          <a href="#features">การตลาด AI</a>
+          <a href="#features">จับคู่ร้านค้า</a>
+        </div>
+        <div class="footer-col">
+          <h4>ข้อมูล</h4>
+          <a href="#problem">ปัญหา</a>
+          <a href="#solution">แนวทาง</a>
+          <a href="#outcomes">ผลลัพธ์</a>
+          <a href="#differentiators">จุดเด่น</a>
+        </div>
+        <div class="footer-col">
+          <h4>ติดต่อ</h4>
+          <a href="#">info@localrise.ai</a>
+          <a href="#">02-xxx-xxxx</a>
+          <a href="#">Line: @LocalRiseAI</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 LocalRise AI — ยกระดับชุมชน ด้วย AI</p>
+        <div class="footer-socials">
+          <a href="#" title="Facebook">f</a>
+          <a href="#" title="TikTok">🎵</a>
+          <a href="#" title="Instagram">📷</a>
+          <a href="#" title="Line">💬</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" title="กลับขึ้นบน">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
